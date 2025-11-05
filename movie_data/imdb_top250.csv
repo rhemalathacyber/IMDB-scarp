@@ -1,0 +1,251 @@
+rank,title,year,rating,url
+1,1. The Shawshank Redemption,1994,9.3(3.1M),https://www.imdb.com/title/tt0111161/
+2,2. The Godfather,1972,9.2(2.2M),https://www.imdb.com/title/tt0068646/
+3,3. The Dark Knight,2008,9.1(3.1M),https://www.imdb.com/title/tt0468569/
+4,4. The Godfather Part II,1974,9.0(1.5M),https://www.imdb.com/title/tt0071562/
+5,5. 12 Angry Men,1957,9.0(954K),https://www.imdb.com/title/tt0050083/
+6,6. The Lord of the Rings: The Return of the King,2003,9.0(2.1M),https://www.imdb.com/title/tt0167260/
+7,7. Schindler's List,1993,9.0(1.6M),https://www.imdb.com/title/tt0108052/
+8,8. The Lord of the Rings: The Fellowship of the Ring,2001,8.9(2.2M),https://www.imdb.com/title/tt0120737/
+9,9. Pulp Fiction,1994,8.8(2.4M),https://www.imdb.com/title/tt0110912/
+10,"10. The Good, the Bad and the Ugly",1966,8.8(872K),https://www.imdb.com/title/tt0060196/
+11,11. The Lord of the Rings: The Two Towers,2002,8.8(1.9M),https://www.imdb.com/title/tt0167261/
+12,12. Forrest Gump,1994,8.8(2.4M),https://www.imdb.com/title/tt0109830/
+13,13. Fight Club,1999,8.8(2.5M),https://www.imdb.com/title/tt0137523/
+14,14. Inception,2010,8.8(2.7M),https://www.imdb.com/title/tt1375666/
+15,15. Star Wars: Episode V - The Empire Strikes Back,1980,8.7(1.5M),https://www.imdb.com/title/tt0080684/
+16,16. The Matrix,1999,8.7(2.2M),https://www.imdb.com/title/tt0133093/
+17,17. Goodfellas,1990,8.7(1.4M),https://www.imdb.com/title/tt0099685/
+18,18. Interstellar,2014,8.7(2.4M),https://www.imdb.com/title/tt0816692/
+19,19. One Flew Over the Cuckoo's Nest,1975,8.6(1.1M),https://www.imdb.com/title/tt0073486/
+20,20. Se7en,1995,8.6(2M),https://www.imdb.com/title/tt0114369/
+21,21. It's a Wonderful Life,1946,8.6(537K),https://www.imdb.com/title/tt0038650/
+22,22. The Silence of the Lambs,1991,8.6(1.7M),https://www.imdb.com/title/tt0102926/
+23,23. Seven Samurai,1954,8.6(392K),https://www.imdb.com/title/tt0047478/
+24,24. Saving Private Ryan,1998,8.6(1.6M),https://www.imdb.com/title/tt0120815/
+25,25. The Green Mile,1999,8.6(1.5M),https://www.imdb.com/title/tt0120689/
+26,26. City of God,2002,8.6(853K),https://www.imdb.com/title/tt0317248/
+27,27. Life Is Beautiful,1997,8.6(794K),https://www.imdb.com/title/tt0118799/
+28,28. Terminator 2: Judgment Day,1991,8.6(1.3M),https://www.imdb.com/title/tt0103064/
+29,29. Star Wars: Episode IV - A New Hope,1977,8.6(1.5M),https://www.imdb.com/title/tt0076759/
+30,30. Back to the Future,1985,8.5(1.4M),https://www.imdb.com/title/tt0088763/
+31,31. Spirited Away,2001,8.6(937K),https://www.imdb.com/title/tt0245429/
+32,32. The Pianist,2002,8.5(989K),https://www.imdb.com/title/tt0253474/
+33,33. Gladiator,2000,8.5(1.8M),https://www.imdb.com/title/tt0172495/
+34,34. Parasite,2019,8.5(1.1M),https://www.imdb.com/title/tt6751668/
+35,35. Psycho,1960,8.5(769K),https://www.imdb.com/title/tt0054215/
+36,36. The Lion King,1994,8.5(1.2M),https://www.imdb.com/title/tt0110357/
+37,37. Grave of the Fireflies,1988,8.5(366K),https://www.imdb.com/title/tt0095327/
+38,38. The Departed,2006,8.5(1.5M),https://www.imdb.com/title/tt0407887/
+39,39. Whiplash,2014,8.5(1.1M),https://www.imdb.com/title/tt2582802/
+40,40. Harakiri,1962,8.6(84K),https://www.imdb.com/title/tt0056058/
+41,41. The Prestige,2006,8.5(1.5M),https://www.imdb.com/title/tt0482571/
+42,42. American History X,1998,8.5(1.3M),https://www.imdb.com/title/tt0120586/
+43,43. Léon: The Professional,1994,8.5(1.3M),https://www.imdb.com/title/tt0110413/
+44,44. Spider-Man: Across the Spider-Verse,2023,8.5(488K),https://www.imdb.com/title/tt9362722/
+45,45. Casablanca,1942,8.5(643K),https://www.imdb.com/title/tt0034583/
+46,46. Cinema Paradiso,1988,8.5(308K),https://www.imdb.com/title/tt0095765/
+47,47. The Intouchables,2011,8.5(1M),https://www.imdb.com/title/tt1675434/
+48,48. The Usual Suspects,1995,8.5(1.2M),https://www.imdb.com/title/tt0114814/
+49,49. Alien,1979,8.5(1M),https://www.imdb.com/title/tt0078748/
+50,50. Modern Times,1936,8.5(278K),https://www.imdb.com/title/tt0027977/
+51,51. Rear Window,1954,8.5(557K),https://www.imdb.com/title/tt0047396/
+52,52. Django Unchained,2012,8.5(1.8M),https://www.imdb.com/title/tt1853728/
+53,53. Once Upon a Time in the West,1968,8.5(376K),https://www.imdb.com/title/tt0064116/
+54,54. City Lights,1931,8.5(211K),https://www.imdb.com/title/tt0021749/
+55,55. Apocalypse Now,1979,8.4(755K),https://www.imdb.com/title/tt0078788/
+56,56. WALL·E,2008,8.4(1.3M),https://www.imdb.com/title/tt0910970/
+57,57. Memento,2000,8.4(1.4M),https://www.imdb.com/title/tt0209144/
+58,58. Dune: Part Two,2024,8.4(677K),https://www.imdb.com/title/tt15239678/
+59,59. Raiders of the Lost Ark,1981,8.4(1.1M),https://www.imdb.com/title/tt0082971/
+60,60. Avengers: Infinity War,2018,8.4(1.3M),https://www.imdb.com/title/tt4154756/
+61,61. The Lives of Others,2006,8.4(434K),https://www.imdb.com/title/tt0405094/
+62,62. Spider-Man: Into the Spider-Verse,2018,8.4(758K),https://www.imdb.com/title/tt4633694/
+63,63. Sunset Boulevard,1950,8.4(254K),https://www.imdb.com/title/tt0043014/
+64,64. Witness for the Prosecution,1957,8.4(155K),https://www.imdb.com/title/tt0051201/
+65,65. Paths of Glory,1957,8.4(231K),https://www.imdb.com/title/tt0050825/
+66,66. The Shining,1980,8.4(1.2M),https://www.imdb.com/title/tt0081505/
+67,67. The Great Dictator,1940,8.4(253K),https://www.imdb.com/title/tt0032553/
+68,68. Inglourious Basterds,2009,8.4(1.7M),https://www.imdb.com/title/tt0361748/
+69,69. Aliens,1986,8.4(825K),https://www.imdb.com/title/tt0090605/
+70,70. 12th Fail,2023,8.7(159K),https://www.imdb.com/title/tt23849204/
+71,71. The Dark Knight Rises,2012,8.4(2M),https://www.imdb.com/title/tt1345836/
+72,72. High and Low,1963,8.4(65K),https://www.imdb.com/title/tt0057565/
+73,73. Coco,2017,8.4(676K),https://www.imdb.com/title/tt2380307/
+74,74. Avengers: Endgame,2019,8.4(1.4M),https://www.imdb.com/title/tt4154796/
+75,75. Amadeus,1984,8.4(457K),https://www.imdb.com/title/tt0086879/
+76,76. Good Will Hunting,1997,8.3(1.2M),https://www.imdb.com/title/tt0119217/
+77,77. Toy Story,1995,8.3(1.1M),https://www.imdb.com/title/tt0114709/
+78,78. Oldboy,2003,8.3(698K),https://www.imdb.com/title/tt0364569/
+79,79. Das Boot,1981,8.4(283K),https://www.imdb.com/title/tt0082096/
+80,80. Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1964,8.3(545K),https://www.imdb.com/title/tt0057012/
+81,81. Your Name.,2016,8.4(374K),https://www.imdb.com/title/tt5311514/
+82,82. Braveheart,1995,8.3(1.1M),https://www.imdb.com/title/tt0112573/
+83,83. Princess Mononoke,1997,8.3(472K),https://www.imdb.com/title/tt0119698/
+84,84. American Beauty,1999,8.3(1.3M),https://www.imdb.com/title/tt0169547/
+85,85. 3 Idiots,2009,8.4(471K),https://www.imdb.com/title/tt1187043/
+86,86. Capernaum,2018,8.4(120K),https://www.imdb.com/title/tt8267604/
+87,87. Joker,2019,8.3(1.7M),https://www.imdb.com/title/tt7286456/
+88,88. Once Upon a Time in America,1984,8.3(402K),https://www.imdb.com/title/tt0087843/
+89,89. Singin' in the Rain,1952,8.3(277K),https://www.imdb.com/title/tt0045152/
+90,90. Come and See,1985,8.3(117K),https://www.imdb.com/title/tt0091251/
+91,91. Requiem for a Dream,2000,8.3(956K),https://www.imdb.com/title/tt0180093/
+92,92. Star Wars: Episode VI - Return of the Jedi,1983,8.3(1.2M),https://www.imdb.com/title/tt0086190/
+93,93. Toy Story 3,2010,8.3(950K),https://www.imdb.com/title/tt0435761/
+94,94. The Hunt,2012,8.3(398K),https://www.imdb.com/title/tt2106476/
+95,95. Ikiru,1952,8.3(99K),https://www.imdb.com/title/tt0044741/
+96,96. Eternal Sunshine of the Spotless Mind,2004,8.3(1.2M),https://www.imdb.com/title/tt0338013/
+97,97. Incendies,2010,8.3(239K),https://www.imdb.com/title/tt1255953/
+98,98. The Apartment,1960,8.3(214K),https://www.imdb.com/title/tt0053604/
+99,99. Lawrence of Arabia,1962,8.3(335K),https://www.imdb.com/title/tt0056172/
+100,100. 2001: A Space Odyssey,1968,8.3(768K),https://www.imdb.com/title/tt0062622/
+101,101. Reservoir Dogs,1992,8.3(1.2M),https://www.imdb.com/title/tt0105236/
+102,102. Scarface,1983,8.3(991K),https://www.imdb.com/title/tt0086250/
+103,103. Heat,1995,8.3(779K),https://www.imdb.com/title/tt0113277/
+104,104. Double Indemnity,1944,8.3(178K),https://www.imdb.com/title/tt0036775/
+105,105. Up,2009,8.3(1.2M),https://www.imdb.com/title/tt1049413/
+106,106. North by Northwest,1959,8.3(365K),https://www.imdb.com/title/tt0053125/
+107,107. M,1931,8.3(180K),https://www.imdb.com/title/tt0022100/
+108,108. Full Metal Jacket,1987,8.2(836K),https://www.imdb.com/title/tt0093058/
+109,109. Citizen Kane,1941,8.2(488K),https://www.imdb.com/title/tt0033467/
+110,110. Vertigo,1958,8.2(452K),https://www.imdb.com/title/tt0052357/
+111,111. Amélie,2001,8.3(829K),https://www.imdb.com/title/tt0211915/
+112,112. Like Stars on Earth,2007,8.3(226K),https://www.imdb.com/title/tt0986264/
+113,113. A Separation,2011,8.3(274K),https://www.imdb.com/title/tt1832382/
+114,114. To Kill a Mockingbird,1962,8.3(347K),https://www.imdb.com/title/tt0056592/
+115,115. Die Hard,1988,8.2(1M),https://www.imdb.com/title/tt0095016/
+116,116. Indiana Jones and the Last Crusade,1989,8.2(851K),https://www.imdb.com/title/tt0097576/
+117,117. The Sting,1973,8.2(295K),https://www.imdb.com/title/tt0070735/
+118,118. A Clockwork Orange,1971,8.2(924K),https://www.imdb.com/title/tt0066921/
+119,119. Metropolis,1927,8.3(198K),https://www.imdb.com/title/tt0017136/
+120,120. Snatch,2000,8.2(961K),https://www.imdb.com/title/tt0208092/
+121,121. 1917,2019,8.2(748K),https://www.imdb.com/title/tt8579674/
+122,122. Oppenheimer,2023,8.3(954K),https://www.imdb.com/title/tt15398776/
+123,123. L.A. Confidential,1997,8.2(650K),https://www.imdb.com/title/tt0119488/
+124,124. Downfall,2004,8.2(394K),https://www.imdb.com/title/tt0363163/
+125,125. Bicycle Thieves,1948,8.2(189K),https://www.imdb.com/title/tt0040522/
+126,126. Dangal,2016,8.3(234K),https://www.imdb.com/title/tt5074352/
+127,127. The Wolf of Wall Street,2013,8.2(1.7M),https://www.imdb.com/title/tt0993846/
+128,128. The Truman Show,1998,8.2(1.3M),https://www.imdb.com/title/tt0120382/
+129,129. Green Book,2018,8.2(660K),https://www.imdb.com/title/tt6966692/
+130,130. Batman Begins,2005,8.2(1.7M),https://www.imdb.com/title/tt0372784/
+131,131. Hamilton,2020,8.3(134K),https://www.imdb.com/title/tt8503618/
+132,132. Taxi Driver,1976,8.2(1M),https://www.imdb.com/title/tt0075314/
+133,133. For a Few Dollars More,1965,8.2(295K),https://www.imdb.com/title/tt0059578/
+134,134. Shutter Island,2010,8.2(1.6M),https://www.imdb.com/title/tt1130884/
+135,135. Judgment at Nuremberg,1961,8.3(94K),https://www.imdb.com/title/tt0055031/
+136,136. Some Like It Hot,1959,8.2(300K),https://www.imdb.com/title/tt0053291/
+137,137. Jurassic Park,1993,8.2(1.2M),https://www.imdb.com/title/tt0107290/
+138,138. There Will Be Blood,2007,8.2(690K),https://www.imdb.com/title/tt0469494/
+139,139. The Kid,1921,8.2(144K),https://www.imdb.com/title/tt0012349/
+140,140. The Father,2020,8.2(221K),https://www.imdb.com/title/tt10272386/
+141,141. All About Eve,1950,8.2(147K),https://www.imdb.com/title/tt0042192/
+142,142. The Chaos Class Failed the Class,1975,8.6(29K),https://www.imdb.com/title/tt0252488/
+143,143. The Sixth Sense,1999,8.2(1.1M),https://www.imdb.com/title/tt0167404/
+144,144. Ran,1985,8.2(148K),https://www.imdb.com/title/tt0089881/
+145,145. Casino,1995,8.2(606K),https://www.imdb.com/title/tt0112641/
+146,146. No Country for Old Men,2007,8.2(1.2M),https://www.imdb.com/title/tt0477348/
+147,147. The Thing,1982,8.2(513K),https://www.imdb.com/title/tt0084787/
+148,148. One Battle After Another,2025,8.2(131K),https://www.imdb.com/title/tt30144839/
+149,149. Top Gun: Maverick,2022,8.2(811K),https://www.imdb.com/title/tt1745960/
+150,150. Unforgiven,1992,8.2(461K),https://www.imdb.com/title/tt0105695/
+151,151. Pan's Labyrinth,2006,8.2(735K),https://www.imdb.com/title/tt0457430/
+152,152. Kill Bill: Vol. 1,2003,8.2(1.3M),https://www.imdb.com/title/tt0266697/
+153,153. Prisoners,2013,8.2(902K),https://www.imdb.com/title/tt1392214/
+154,154. A Beautiful Mind,2001,8.2(1M),https://www.imdb.com/title/tt0268978/
+155,155. The Treasure of the Sierra Madre,1948,8.2(139K),https://www.imdb.com/title/tt0040897/
+156,156. Howl's Moving Castle,2004,8.2(498K),https://www.imdb.com/title/tt0347149/
+157,157. Finding Nemo,2003,8.2(1.2M),https://www.imdb.com/title/tt0266543/
+158,158. Yojimbo,1961,8.2(141K),https://www.imdb.com/title/tt0055630/
+159,159. The Great Escape,1963,8.2(273K),https://www.imdb.com/title/tt0057115/
+160,160. Monty Python and the Holy Grail,1975,8.2(596K),https://www.imdb.com/title/tt0071853/
+161,161. The Elephant Man,1980,8.2(278K),https://www.imdb.com/title/tt0080678/
+162,162. The Best of Youth,2003,8.4(27K),https://www.imdb.com/title/tt0346336/
+163,163. Klaus,2019,8.2(222K),https://www.imdb.com/title/tt4729430/
+164,164. Dial M for Murder,1954,8.2(201K),https://www.imdb.com/title/tt0046912/
+165,165. Gone with the Wind,1939,8.2(352K),https://www.imdb.com/title/tt0031381/
+166,166. The Secret in Their Eyes,2009,8.2(238K),https://www.imdb.com/title/tt1305806/
+167,167. Chinatown,1974,8.1(371K),https://www.imdb.com/title/tt0071315/
+168,"168. Lock, Stock and Two Smoking Barrels",1998,8.1(643K),https://www.imdb.com/title/tt0120735/
+169,169. V for Vendetta,2005,8.1(1.2M),https://www.imdb.com/title/tt0434409/
+170,170. Demon Slayer: Kimetsu no Yaiba- The Movie - Infinity Castle,2025,8.5(49K),https://www.imdb.com/title/tt32820897/
+171,171. Rashomon,1950,8.1(193K),https://www.imdb.com/title/tt0042876/
+172,172. Inside Out,2015,8.1(890K),https://www.imdb.com/title/tt2096673/
+173,173. Catch Me If You Can,2002,8.1(1.2M),https://www.imdb.com/title/tt0264464/
+174,"174. Three Billboards Outside Ebbing, Missouri",2017,8.1(594K),https://www.imdb.com/title/tt5027774/
+175,175. Trainspotting,1996,8.1(759K),https://www.imdb.com/title/tt0117951/
+176,176. The Bridge on the River Kwai,1957,8.1(246K),https://www.imdb.com/title/tt0050212/
+177,177. Harry Potter and the Deathly Hallows: Part 2,2011,8.1(1M),https://www.imdb.com/title/tt1201607/
+178,178. Raging Bull,1980,8.1(403K),https://www.imdb.com/title/tt0081398/
+179,179. Fargo,1996,8.1(768K),https://www.imdb.com/title/tt0116282/
+180,180. Warrior,2011,8.1(522K),https://www.imdb.com/title/tt1291584/
+181,181. The Wild Robot,2024,8.2(203K),https://www.imdb.com/title/tt29623480/
+182,182. Dead Poets Society,1989,8.1(620K),https://www.imdb.com/title/tt0097165/
+183,183. Million Dollar Baby,2004,8.1(756K),https://www.imdb.com/title/tt0405159/
+184,184. Ben-Hur,1959,8.1(267K),https://www.imdb.com/title/tt0052618/
+185,185. Mad Max: Fury Road,2015,8.1(1.2M),https://www.imdb.com/title/tt1392190/
+186,186. Barry Lyndon,1975,8.1(199K),https://www.imdb.com/title/tt0072684/
+187,187. Gran Torino,2008,8.1(851K),https://www.imdb.com/title/tt1205489/
+188,188. My Neighbor Totoro,1988,8.1(419K),https://www.imdb.com/title/tt0096283/
+189,189. Hacksaw Ridge,2016,8.1(658K),https://www.imdb.com/title/tt2119532/
+190,190. Children of Heaven,1997,8.2(88K),https://www.imdb.com/title/tt0118849/
+191,191. The Grand Budapest Hotel,2014,8.1(946K),https://www.imdb.com/title/tt2278388/
+192,192. 12 Years a Slave,2013,8.1(775K),https://www.imdb.com/title/tt2024544/
+193,193. Before Sunrise,1995,8.1(368K),https://www.imdb.com/title/tt0112471/
+194,194. Blade Runner,1982,8.1(868K),https://www.imdb.com/title/tt0083658/
+195,195. Spider-Man: No Way Home,2021,8.2(985K),https://www.imdb.com/title/tt10872600/
+196,196. Memories of Murder,2003,8.1(254K),https://www.imdb.com/title/tt0353969/
+197,197. Ratatouille,2007,8.1(913K),https://www.imdb.com/title/tt0382932/
+198,198. How to Train Your Dragon,2010,8.1(871K),https://www.imdb.com/title/tt0892769/
+199,199. Gone Girl,2014,8.1(1.1M),https://www.imdb.com/title/tt2267998/
+200,"200. Monsters, Inc.",2001,8.1(1M),https://www.imdb.com/title/tt0198781/
+201,201. Jaws,1975,8.1(721K),https://www.imdb.com/title/tt0073195/
+202,202. In the Name of the Father,1993,8.1(200K),https://www.imdb.com/title/tt0107207/
+203,203. Ford v Ferrari,2019,8.1(548K),https://www.imdb.com/title/tt1950186/
+204,204. Wild Tales,2014,8.1(234K),https://www.imdb.com/title/tt3011894/
+205,205. The Gold Rush,1925,8.1(126K),https://www.imdb.com/title/tt0015864/
+206,206. Sherlock Jr.,1924,8.1(64K),https://www.imdb.com/title/tt0015324/
+207,207. Mary and Max,2009,8.1(199K),https://www.imdb.com/title/tt0978762/
+208,208. The Deer Hunter,1978,8.1(381K),https://www.imdb.com/title/tt0077416/
+209,209. The Wages of Fear,1953,8.1(72K),https://www.imdb.com/title/tt0046268/
+210,210. The General,1926,8.1(104K),https://www.imdb.com/title/tt0017925/
+211,211. Logan,2017,8.1(908K),https://www.imdb.com/title/tt3315342/
+212,212. Mr. Smith Goes to Washington,1939,8.1(128K),https://www.imdb.com/title/tt0031679/
+213,213. On the Waterfront,1954,8.1(175K),https://www.imdb.com/title/tt0047296/
+214,214. Rocky,1976,8.1(674K),https://www.imdb.com/title/tt0075148/
+215,215. Wild Strawberries,1957,8.1(123K),https://www.imdb.com/title/tt0050986/
+216,216. Tokyo Story,1953,8.1(76K),https://www.imdb.com/title/tt0046438/
+217,217. Pirates of the Caribbean: The Curse of the Black Pearl,2003,8.1(1.3M),https://www.imdb.com/title/tt0325980/
+218,218. The Third Man,1949,8.1(192K),https://www.imdb.com/title/tt0041959/
+219,219. Spotlight,2015,8.1(527K),https://www.imdb.com/title/tt1895587/
+220,220. Maharaja,2024,8.3(76K),https://www.imdb.com/title/tt26548265/
+221,221. The Terminator,1984,8.1(983K),https://www.imdb.com/title/tt0088247/
+222,222. La haine,1995,8.1(219K),https://www.imdb.com/title/tt0113247/
+223,223. The Big Lebowski,1998,8.1(904K),https://www.imdb.com/title/tt0118715/
+224,224. Jai Bhim,2021,8.6(231K),https://www.imdb.com/title/tt15097216/
+225,225. The Seventh Seal,1957,8.1(213K),https://www.imdb.com/title/tt0050976/
+226,226. Room,2015,8.1(474K),https://www.imdb.com/title/tt3170832/
+227,227. The Sound of Music,1965,8.1(284K),https://www.imdb.com/title/tt0059742/
+228,228. Hotel Rwanda,2004,8.1(388K),https://www.imdb.com/title/tt0395169/
+229,229. The Best Years of Our Lives,1946,8.1(76K),https://www.imdb.com/title/tt0036868/
+230,230. Platoon,1986,8.1(464K),https://www.imdb.com/title/tt0091763/
+231,231. Before Sunset,2004,8.1(308K),https://www.imdb.com/title/tt0381681/
+232,232. A Silent Voice: The Movie,2016,8.2(130K),https://www.imdb.com/title/tt5323662/
+233,233. The Incredibles,2004,8.0(878K),https://www.imdb.com/title/tt0317705/
+234,234. The Exorcist,1973,8.1(489K),https://www.imdb.com/title/tt0070047/
+235,235. Hachi: A Dog's Tale,2009,8.1(335K),https://www.imdb.com/title/tt1028532/
+236,236. Rush,2013,8.1(548K),https://www.imdb.com/title/tt1979320/
+237,237. The Wizard of Oz,1939,8.1(458K),https://www.imdb.com/title/tt0032138/
+238,238. Stand by Me,1986,8.1(475K),https://www.imdb.com/title/tt0092005/
+239,239. The Passion of Joan of Arc,1928,8.1(67K),https://www.imdb.com/title/tt0019254/
+240,240. The Iron Giant,1999,8.1(252K),https://www.imdb.com/title/tt0129167/
+241,241. My Father and My Son,2005,8.2(99K),https://www.imdb.com/title/tt0476735/
+242,242. The Handmaiden,2016,8.1(195K),https://www.imdb.com/title/tt4016934/
+243,243. Network,1976,8.1(183K),https://www.imdb.com/title/tt0074958/
+244,244. The Battle of Algiers,1966,8.1(73K),https://www.imdb.com/title/tt0058946/
+245,245. Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train,2020,8.2(94K),https://www.imdb.com/title/tt11032374/
+246,246. The Grapes of Wrath,1940,8.1(107K),https://www.imdb.com/title/tt0032551/
+247,247. To Be or Not to Be,1942,8.1(48K),https://www.imdb.com/title/tt0035446/
+248,248. Gangs of Wasseypur,2012,8.2(111K),https://www.imdb.com/title/tt1954470/
+249,249. The Help,2011,8.1(521K),https://www.imdb.com/title/tt1454029/
+250,250. Drishyam,2015,8.2(105K),https://www.imdb.com/title/tt4430212/
